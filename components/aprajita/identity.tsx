@@ -18,5 +18,5 @@ export function AprajitaWelcome(){
   setVisible(true);
  },[]);
  if(!visible)return null;
- return <div className="aprajita-welcome" role="status"><p>Welcome to APRAJITA. Choose a language and start building.</p><button className="icon-button" aria-label="Dismiss APRAJITA welcome" onClick={()=>setVisible(false)}><X size={18}/></button></div>;
+ return <div className="aprajita-welcome" role="status"><p>Welcome to VROOM. Choose a language and start building.</p><button className="icon-button" aria-label="Dismiss APRAJITA welcome" onClick={()=>setVisible(false)}><X size={18}/></button></div>;
 }

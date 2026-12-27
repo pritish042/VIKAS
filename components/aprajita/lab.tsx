@@ -38,7 +38,7 @@ export default function Lab({signedIn,onProfile,onSignIn}:{signedIn:boolean;onPr
   }finally{if(alive.current){setRunning(false);setPythonPhase('idle');}}
  }
  const discard=()=>!dirty||confirm('Discard unsaved changes? Save first to keep your work.');
- const heading=<div data-guide-id="labs-workspace" className="page-heading"><div><span className="eyebrow">A LITTLE PRACTICE, EVERY DAY</span><h1 className="aprajita-title"><AprajitaIcon header/><span>APRAJITA <em>Code Lab.</em></span></h1><p>Write, try and save your own programs.</p></div></div>;
+ const heading=<div data-guide-id="labs-workspace" className="page-heading"><div><span className="eyebrow">A LITTLE PRACTICE, EVERY DAY</span><h1 className="aprajita-title"><AprajitaIcon header/><span>VROOM <em>Code Lab.</em></span></h1><p>Write, try and save your own programs.</p></div></div>;
  if(!signedIn)return <section className="aprajita enter">{heading}<AprajitaWelcome/><div className="panel"><h2>Sign in to open your lab</h2><p>Your saved education profile determines access. Your files stay with your account.</p><button className="primary" onClick={onSignIn}>Sign in</button></div></section>;
  if(loading)return <section className="aprajita">{heading}<AprajitaWelcome/><p role="status">Checking your saved profile…</p></section>;
  return <section className="aprajita enter">{heading}<AprajitaWelcome/>{error&&<p className="notice error" role="alert">{error}</p>}{notice&&<p className="notice" role="status">{notice}</p>}
